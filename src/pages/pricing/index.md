@@ -89,9 +89,9 @@ showerPricing:
   - name: 当店利用時30分
     price: "330"
   - name: シャワーのみ30分
-    price: "710"
+    price: "730"
   - name: 各延長10分
-    price: "100"
+    price: "110"
   - name: フェイスタオル販売
     price: "150"
   - name: バスタオル販売
