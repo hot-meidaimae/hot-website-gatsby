@@ -3,9 +3,7 @@ path: /pricing
 templateKey: pricing-page
 image: /img/hotstation_logo-min.png
 title: 料金・システム
-notice: |-
-  値下げしました！！
-  深夜と土日祝の割増がなくなりましたので、いつでもお財布に優しい価格でご利用頂けます！さらに学割（学生証提示で１０％オフ）もあります！
+notice: お得なモーニングパック新設しました！午前６時～１２時入店で１５時間までのパックが割安になります！
 description: |
   ・店内で通話やzoomはできません。
   ・料金は後払いです。一番お得なコースが自動で適用されます。
