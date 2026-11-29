@@ -77,11 +77,11 @@ servicePricing:
     openPriceTax: "3500"
     boothPrice: "5455"
     boothPriceTax: "6000"
-  - name: モーニングパック2時間（午前6時～11時の入店から2時間）平日限定
-    boothPrice: "728"
-    boothPriceTax: "800"
-    openPrice: "637"
-    openPriceTax: "700"
+  - name: モーニングパック2時間（午前6時～12時の入店から2時間）平日限定
+    boothPrice: パックが激安（１～１５時間）
+    boothPriceTax: ー
+    openPrice: パックが激安（１～１５時間）
+    openPriceTax: ー
   - name: 夜ふかしまんがパック2時間（午後19時～24時の入店から2時間）平日・土日祝OK
     boothPrice: "819"
     boothPriceTax: "900"
