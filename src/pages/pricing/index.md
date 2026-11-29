@@ -18,20 +18,20 @@ description: |
   ・会員の方はポイントが貯まります（例・個室３時間パックで６５円分、１２時間パックで１６０円分、２４時間パックで３００円分）かなりの還元率です・・・
 servicePricing:
   - name: 最初の30分
-    boothPrice: "364"
-    boothPriceTax: "400"
-    openPrice: "346"
-    openPriceTax: "380"
+    boothPrice: "391"
+    boothPriceTax: "430"
+    openPrice: "364"
+    openPriceTax: "400"
   - name: 各延長10分
-    boothPrice: "110"
-    boothPriceTax: "120"
-    openPrice: "91"
-    openPriceTax: "100"
+    boothPrice: "119"
+    boothPriceTax: "130"
+    openPrice: "100"
+    openPriceTax: "110"
   - name: 1時間パック（終日）
-    boothPrice: "546"
-    boothPriceTax: "600"
-    openPrice: "528"
-    openPriceTax: "580"
+    boothPrice: "573"
+    boothPriceTax: "630"
+    openPrice: "537"
+    openPriceTax: "590"
   - name: 2時間パック（終日）
     openPrice: "910"
     openPriceTax: "1000"
@@ -45,23 +45,23 @@ servicePricing:
   - name: 6時間パック（終日）
     openPrice: "1546"
     openPriceTax: "1700"
-    boothPrice: "1819"
-    boothPriceTax: "2000"
+    boothPrice: "2000"
+    boothPriceTax: "2200"
   - name: 9時間パック（終日）
-    boothPrice: "2364"
-    boothPriceTax: "2600"
+    boothPrice: "2637"
+    boothPriceTax: "2900"
     openPrice: "1819"
     openPriceTax: "2000"
   - name: 12時間パック（終日）
     openPrice: "2091"
     openPriceTax: "2300"
-    boothPrice: "2910"
-    boothPriceTax: "3200"
+    boothPrice: "3182"
+    boothPriceTax: "3500"
   - name: 15時間パック（終日）
     openPrice: "2364"
     openPriceTax: "2600"
-    boothPrice: "3546"
-    boothPriceTax: "3900"
+    boothPrice: "3819"
+    boothPriceTax: "4200"
   - name: 18時間パック（終日）
     openPrice: "2637"
     openPriceTax: "2900"
